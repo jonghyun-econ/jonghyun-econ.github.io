@@ -12,7 +12,7 @@ My research is in **microeconomic theory**, with a focus on **information econom
 
 ### <a href="{{ '/assets/pdf/Recursive Bayesian Compression and False Certainty.pdf' | relative_url }}" target="_blank">Recursive Bayesian Compression and False Certainty</a>
 
-**Abstract:** This paper studies how recursively compressing beliefs into marginal assessments can distort Bayesian learning, even when the learner observes every signal and knows the correct statistical model. I characterize which false states can become self-reinforcing under this form of belief compression, show that false certainty can arise robustly from interior beliefs, and identify exactly when marginal records contain enough information to reproduce full Bayesian updating.
+**Abstract:** This paper studies learning when a learner retains only marginal beliefs about individual components and treats them as independent before each Bayesian update. We show that this form of belief compression can lead to false certainty. A state can become certain only if changing any single component does not improve its fit to the observations, while strict comparisons make it locally attracting. We provide a finite test identifying which components are guaranteed to be learned correctly regardless of full-support initial beliefs. We also show that more accurate reports about relationships between components can reinforce mutually supporting mistakes and even remove guarantees of correct learning.
 
 ---
 
